@@ -1,0 +1,53 @@
+// Add each measure using Modeling > New measure.
+// Main imported table name: FactActivity
+
+Total Activity Windows =
+COUNTROWS ( FactActivity )
+
+Unique Volunteers =
+DISTINCTCOUNT ( FactActivity[SubjectID] )
+
+Activities Recorded =
+DISTINCTCOUNT ( FactActivity[ActivityID] )
+
+Movement Windows =
+CALCULATE (
+    [Total Activity Windows],
+    FactActivity[ActivityGroup] = "Movement"
+)
+
+Stationary Windows =
+CALCULATE (
+    [Total Activity Windows],
+    FactActivity[ActivityGroup] = "Stationary"
+)
+
+Movement Share =
+DIVIDE ( [Movement Windows], [Total Activity Windows], 0 )
+
+Stationary Share =
+DIVIDE ( [Stationary Windows], [Total Activity Windows], 0 )
+
+Training Windows =
+CALCULATE (
+    [Total Activity Windows],
+    FactActivity[DatasetSplit] = "Train"
+)
+
+Testing Windows =
+CALCULATE (
+    [Total Activity Windows],
+    FactActivity[DatasetSplit] = "Test"
+)
+
+Average Windows per Volunteer =
+DIVIDE ( [Total Activity Windows], [Unique Volunteers], 0 )
+
+Average Body Acceleration =
+AVERAGE ( FactActivity[tBodyAccMag_mean] )
+
+Average Body Acceleration Variation =
+AVERAGE ( FactActivity[tBodyAccMag_std] )
+
+Average Gyroscope Magnitude =
+AVERAGE ( FactActivity[tBodyGyroMag_mean] )

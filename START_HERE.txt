@@ -1,0 +1,12 @@
+START HERE — HUMAN ACTIVITY RECOGNITION POWER BI
+
+1. Extract this ZIP folder.
+2. Open Report_Build_Guide.md.
+3. In Power BI Desktop, import Data/FactActivity.csv, Data/DimActivity.csv and Data/DimSubject.csv.
+4. Create the two relationships described in the guide.
+5. Add measures from DAX_Measures.dax.
+6. Apply PowerBI_Theme.json.
+7. Build the three chart-focused report pages using the guide and Dashboard_Preview.png.
+8. Save your finished report as Human_Activity_Recognition.pbix.
+
+The source dataset and model tables are prepared. A native PBIX must be saved inside Power BI Desktop; this environment cannot create or verify that proprietary report file.

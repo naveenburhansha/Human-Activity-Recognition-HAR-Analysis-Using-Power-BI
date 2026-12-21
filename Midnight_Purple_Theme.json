@@ -1,0 +1,79 @@
+{
+  "name": "Midnight Purple - Human Activity",
+  "dataColors": [
+    "#9B5CFF",
+    "#C9A7FF",
+    "#7B42C4",
+    "#A879E8",
+    "#5D2C91",
+    "#E0C9FF"
+  ],
+  "background": "#0B0B10",
+  "foreground": "#F4F0FA",
+  "tableAccent": "#9B5CFF",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFace": "Aptos Display",
+            "fontSize": 14,
+            "color": {
+              "solid": {
+                "color": "#F4F0FA"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "fontFace": "Aptos",
+            "color": {
+              "solid": {
+                "color": "#D8C9EA"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D8C9EA"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D8C9EA"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#17131F"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#342447"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

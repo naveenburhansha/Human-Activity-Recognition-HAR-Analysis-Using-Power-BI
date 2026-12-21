@@ -1,0 +1,27 @@
+-- Create these measures in Power BI (Modeling > New measure)
+Total Windows = COUNTROWS(HAR_ActivityData)
+
+Activities Recorded = DISTINCTCOUNT(HAR_ActivityData[Activity])
+
+Volunteers = DISTINCTCOUNT(HAR_ActivityData[SubjectID])
+
+Average Body Acceleration =
+AVERAGE(HAR_ActivityData[tBodyAccMag-mean()])
+
+Average Body Movement Variation =
+AVERAGE(HAR_ActivityData[tBodyAccMag-std()])
+
+Walking Windows =
+CALCULATE([Total Windows], HAR_ActivityData[Activity] = "Walking")
+
+Static Activity Windows =
+CALCULATE(
+    [Total Windows],
+    HAR_ActivityData[Activity] IN {"Sitting", "Standing", "Laying"}
+)
+
+Activity Share % =
+DIVIDE(
+    [Total Windows],
+    CALCULATE([Total Windows], ALL(HAR_ActivityData[Activity]))
+)
