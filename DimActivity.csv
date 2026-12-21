@@ -1,0 +1,7 @@
+ActivityID,Activity,ActivityGroup,ActivityDescription
+1,Walking,Movement,Walking on a level surface
+2,Walking Upstairs,Movement,Walking while moving up stairs
+3,Walking Downstairs,Movement,Walking while moving down stairs
+4,Sitting,Stationary,"Seated, with limited body movement"
+5,Standing,Stationary,"Upright posture, with limited body movement"
+6,Laying,Stationary,Lying down

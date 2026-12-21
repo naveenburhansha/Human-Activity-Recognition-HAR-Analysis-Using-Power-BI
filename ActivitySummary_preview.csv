@@ -1,0 +1,13 @@
+ActivityID,Activity,ActivityGroup,DatasetSplit,WindowCount,UniqueSubjects
+1,Walking,Movement,Test,496,9
+1,Walking,Movement,Train,1226,21
+2,Walking Upstairs,Movement,Test,471,9
+2,Walking Upstairs,Movement,Train,1073,21
+3,Walking Downstairs,Movement,Test,420,9
+3,Walking Downstairs,Movement,Train,986,21
+4,Sitting,Stationary,Test,491,9
+4,Sitting,Stationary,Train,1286,21
+5,Standing,Stationary,Test,532,9
+5,Standing,Stationary,Train,1374,21
+6,Laying,Stationary,Test,537,9
+6,Laying,Stationary,Train,1407,21

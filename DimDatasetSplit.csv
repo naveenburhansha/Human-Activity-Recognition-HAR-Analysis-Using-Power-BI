@@ -1,0 +1,3 @@
+DatasetSplit,SplitDescription
+Train,Data partition used to train models
+Test,Data partition held out for testing
