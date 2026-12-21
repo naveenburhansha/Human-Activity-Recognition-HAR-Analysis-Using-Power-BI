@@ -31,6 +31,3 @@ Explore six labelled human activities using smartphone accelerometer and gyrosco
 3. The 561 columns are engineered statistical/signal features, not raw sensor readings.
 4. The dataset does not provide participant names, age, gender, calories, step counts or timestamps.
 5. Sensor features should not be presented as medical measurements.
-
-## Data source
-UCI Human Activity Recognition Using Smartphones Dataset, Version 1.0. The original README, feature information, feature list and activity labels are included in `References/`.
